@@ -17,7 +17,7 @@ Experience Teman Tanam directly through your web browser.
 ![Status](https://img.shields.io/badge/Status-In_Development-green?style=for-the-badge)
 
 ## 📸 Application Preview
-<img width="1344" height="629" alt="Screenshot 2026-12-15 085552" src="https://github.com/user-attachments/assets/9fd2ea8a-e833-46d5-88b8-7d1373129514" />
+<img width="1347" height="629" alt="Screenshot 2026-12-15 091413" src="https://github.com/user-attachments/assets/faee280c-fd7b-40de-b5a4-124eaf4e2f81" />
 
 The Teman Tanam dashboard provides an integrated interface
 for agricultural planning, crop selection, planting schedules,
