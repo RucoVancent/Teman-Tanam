@@ -16,6 +16,13 @@ Experience Teman Tanam directly through your web browser.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-In_Development-green?style=for-the-badge)
 
+## 📸 Application Preview
+<img width="1344" height="629" alt="Screenshot 2026-12-15 085552" src="https://github.com/user-attachments/assets/9fd2ea8a-e833-46d5-88b8-7d1373129514" />
+
+The Teman Tanam dashboard provides an integrated interface
+for agricultural planning, crop selection, planting schedules,
+estimated harvest dates, cultivation phases, and progress monitoring.
+
 ## 📖 About the Project
 
 Teman Tanam is a web-based agricultural planning and crop
