@@ -1,10 +1,3 @@
-
-# 🌾 Teman Tanam
-
-### Smart Agriculture & Crop Planning Management
-
-> Tanam Terencana, Panen Lebih Optimal.
-
 # 🌾 Teman Tanam
 
 ### Smart Agriculture & Crop Planning Management
