@@ -147,7 +147,8 @@ when making important cultivation decisions.
 
 ## 📄 License
 
-An open-source license has not yet been specified.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 
 ## 👨‍💻 Project Maintainer
 
